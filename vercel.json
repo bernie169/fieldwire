@@ -1,0 +1,19 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/morning-digest",
+      "schedule": "0 6 * * *"
+    }
+  ],
+  "functions": {
+    "app/api/cron/morning-digest/route.js": {
+      "maxDuration": 300
+    },
+    "app/api/news/[sport]/route.js": {
+      "maxDuration": 60
+    },
+    "app/api/email/send/route.js": {
+      "maxDuration": 60
+    }
+  }
+}

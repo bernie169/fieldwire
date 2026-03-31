@@ -1,0 +1,20 @@
+{
+  "name": "fieldwire",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "db:setup": "node scripts/setupDb.js"
+  },
+  "dependencies": {
+    "next": "14.2.3",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "@supabase/supabase-js": "^2.43.0",
+    "@sendgrid/mail": "^8.1.0",
+    "axios": "^1.6.0",
+    "rss-parser": "^3.13.0"
+  }
+}

@@ -1,0 +1,36 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --ink:        #0f1117;
+  --ink-2:      #374151;
+  --ink-3:      #6b7280;
+  --ink-4:      #9ca3af;
+  --border:     #e5e7eb;
+  --border-2:   #d1d5db;
+  --surface:    #ffffff;
+  --bg:         #f8f9fa;
+  --rugby:      #166534;
+  --rugby-bg:   #dcfce7;
+  --football:   #1e40af;
+  --football-bg:#dbeafe;
+  --font-sans:  var(--font-sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif);
+  --font-serif: var(--font-serif, Georgia, serif);
+  --r:          8px;
+  --r-lg:       12px;
+}
+
+html { font-size: 16px; }
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+button { cursor: pointer; font-family: var(--font-sans); }
+input  { font-family: var(--font-sans); }
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-thumb { background: var(--border-2); border-radius: 3px; }
